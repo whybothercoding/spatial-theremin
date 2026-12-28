@@ -50,13 +50,13 @@ Combines high-speed webcam hand tracking (**MediaPipe Hands**) with a native Max
 In your terminal, navigate to the project directory and start the Node bridge:
 
 ```bash
-cd /Users/theo.dev/Documents/misc/my-ableton/devices/spatial-theremin/vision
+cd /Users/theo.dev/Documents/private/my-ableton/devices/spatial-theremin/vision
 node server.js
 ```
 
 *(Or as a background one-liner that automatically opens your browser):*
 ```bash
-node /Users/theo.dev/Documents/misc/my-ableton/devices/spatial-theremin/vision/server.js & open http://127.0.0.1:8080
+node /Users/theo.dev/Documents/private/my-ableton/devices/spatial-theremin/vision/server.js & open http://127.0.0.1:8080
 ```
 
 ### 2. Open the Web HUD
