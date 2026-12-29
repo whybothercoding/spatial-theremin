@@ -47,16 +47,16 @@ Combines high-speed webcam hand tracking (**MediaPipe Hands**) with a native Max
 ## Quick Start Guide
 
 ### 1. Start the Vision Server
-In your terminal, navigate to the project directory and start the Node bridge:
+Clone this repo, then start the Node bridge from the repo root:
 
 ```bash
-cd /Users/theo.dev/Documents/private/my-ableton/devices/spatial-theremin/vision
+cd vision
 node server.js
 ```
 
 *(Or as a background one-liner that automatically opens your browser):*
 ```bash
-node /Users/theo.dev/Documents/private/my-ableton/devices/spatial-theremin/vision/server.js & open http://127.0.0.1:8080
+node vision/server.js & open http://127.0.0.1:8080
 ```
 
 ### 2. Open the Web HUD
